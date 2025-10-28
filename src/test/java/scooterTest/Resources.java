@@ -1,4 +1,4 @@
-package org.example.scooterTest;
+package scooterTest;
 
 public class Resources {
     // Base URL
